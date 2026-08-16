@@ -1,0 +1,2 @@
+# arc-solver-dsl runs on the standard library alone.
+# The sandbox validator requires this file to exist, and caps dependencies at 100.
